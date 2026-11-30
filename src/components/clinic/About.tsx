@@ -34,7 +34,7 @@ export const About: React.FC = () => {
               loading="lazy"
             />
           </div>
-          <div className="absolute -top-6 -right-2 md:right-6 bg-[#642C4B] text-[#FFFDFC] rounded-full w-36 h-36 md:w-44 md:h-44 flex flex-col items-center justify-center text-center px-4 shadow-[0_24px_50px_-20px_rgba(100,44,75,0.5)]">
+          <div className="absolute -top-6 -left-2 md:left-6 bg-[#642C4B] text-[#FFFDFC] rounded-full w-36 h-36 md:w-44 md:h-44 flex flex-col items-center justify-center text-center px-4 shadow-[0_24px_50px_-20px_rgba(100,44,75,0.5)]">
             <span className="font-serif text-sm md:text-base leading-tight italic">
               {t("sobre.pele")}
             </span>

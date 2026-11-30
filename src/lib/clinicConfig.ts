@@ -368,7 +368,7 @@ export const testimonials: TestimonialData = {
 export const heroImage = 'https://res.cloudinary.com/xiupvhfs/image/upload/v1795538063/WhatsApp_Image_2026-10-28_at_17.26.34.jpg';
 
 export const aboutImage =
-  "https://res.cloudinary.com/xiupvhfs/image/upload/v1792595689/espaco-3.jpg";
+  "https://res.cloudinary.com/xiupvhfs/image/upload/v1796055983/WhatsApp_Image_2026-11-30_at_11.59.28.jpg";
 
 export const featuredImage =
   "https://res.cloudinary.com/xiupvhfs/image/upload/v1792096710/Libera%C3%A7%C3%A3o_miofascial_restaurativa.jpg";
