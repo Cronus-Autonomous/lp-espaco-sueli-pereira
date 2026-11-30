@@ -227,13 +227,13 @@ export const treatments: Treatment[] = [
       "https://res.cloudinary.com/xiupvhfs/image/upload/v1792096710/Massagem_Detox_corporal.jpg",
   },
   {
-    id: "Pilates",
-    name: "Pilates",
+    id: "Mat Pilates",
+    name: "Mat Pilates",
     category: "Corporal",
     description:
-      "Prática de exercícios que trabalha força, flexibilidade, equilíbrio e consciência corporal, com orientação profissional.",
+      "Mat Pilates é uma prática no solo, sem aparelhos, que utiliza o peso corporal para fortalecer os músculos, melhorar a postura, o equilíbrio, a flexibilidade e a mobilidade.",
     image:
-      "https://res.cloudinary.com/xiupvhfs/image/upload/v1792598211/Pilates.jpg",
+      "https://res.cloudinary.com/xiupvhfs/image/upload/v1796053363/WhatsApp_Image_2026-11-30_at_12.00.58.jpg",
   },
 ];
 
